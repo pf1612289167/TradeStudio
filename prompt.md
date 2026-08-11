@@ -287,3 +287,16 @@ output: SignalEvent
 * 策略性能分析（Sharpe Ratio等）
 * 插件系统（策略热加载）
 * 简单权限系统（多用户）
+
+### ============================================================
+### 长桥开放平台 API 配置
+### ============================================================
+
+### API 配置（行情和交易使用相同的密钥）
+LONGPORT_APP_KEY=42852f29afe3b3228a6ecfbbaa819684
+LONGPORT_APP_SECRET=6df67588ff5ccf295bab97b2db62b968153145866fc1254f3ee1f752193fea56
+LONGPORT_ACCESS_TOKEN=m_eyJhbGciOiJSUzI1NiIsImtpZCI6ImQ5YWRiMGIxYTdlNzYxNzEiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJsb25nYnJpZGdlIiwic3ViIjoiYWNjZXNzX3Rva2VuIiwiZXhwIjoxNzg1Njg3ODA1LCJpYXQiOjE3Nzc5MTE4MDYsImFrIjoiNDI4NTJmMjlhZmUzYjMyMjhhNmVjZmJiYWE4MTk2ODQiLCJhYWlkIjoyMDcxNTkzOCwiYWMiOiJsYl9wYXBlcnRyYWRpbmciLCJtaWQiOjE0NzgzMzUwLCJzaWQiOiJoQ21kVVlQTjZKeUhSOXpDd01PazZ3PT0iLCJibCI6MywidWwiOjAsImlrIjoibGJfcGFwZXJ0cmFkaW5nXzIwNzE1OTM4In0.mDdyVNL4M10HJY-hRz4WCGtQbePnFuWwLjNsQR6n_Do8DAd84Yn_BZ0myhvEuHlsTRhluK5T398q14CVIYigJIULxOfBVG8Q_CFIUDOpokKeak6uy0bmKNwvl19QYb0GUaDFwbnakn8gIwK8FkrtVNELUYCjjqcCXQvczm_-6VzBUWU1p1Y7L-_vJ5KwSp7fzGBsgmHSAANk-gAxJpWXAd2cED4m8qO35XoKYwsogoWYluLWmsoEXpb0TTN2_1VhmOHp3I34rdC4y_00zV5JVSBaZGCFTtt1lrjkRqER9mlj0nbUuqSI_uBiGdteBGfx6Tj6LUDvlJ3rB47AS2fZ4yd37FVjda_xipPMwooOA-zs_Y7vTVCs7BqKR8kD8Egl29U_TAMYGymW-2PUiuxf__0EDfVe3wI519nqw3b4LkmY-aaSqMHMxZdqTQXD8orfbQfJcgcShQjJe_XlZxup1kjdFTm4nBri-OYIAD00qIaDkYJV7EBuOraxtshkmx3QNerqnl63OT2tWd3SNbsGtH7b_k8jqu3bnLQf2BSxCMqCyE-iWb74ZVJK0vOeuR3PIwo-V_Hfh-_aPpAMW9IKmckzLCSU8oN_Mzq4dgme276bELoFdMx2QO2wqcBhAv1XRBAmP_hay4wu1VnoolnFfScHG2VyDXDJTdSqrtHcZvA
+
+### 注意：长桥开放平台中，行情API和交易API使用相同的密钥
+### 系统会自动使用上述密钥初始化行情上下文和交易上下文
+### 无需单独配置交易API密钥
